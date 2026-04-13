@@ -1,0 +1,21 @@
+{
+  "name": "cypress-vs-selenium-migration-2026",
+  "version": "0.1.0",
+  "description": "Companion code: Cypress vs Selenium migration playbook — three Selenium tests and their Cypress equivalents.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "mocha 'before/**/*.test.js' --timeout 60000",
+    "cy:run": "cypress run",
+    "cy:open": "cypress open"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.27.0",
+    "chromedriver": "^131.0.0",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "mocha": "^11.1.0",
+    "cypress": "^13.17.0"
+  }
+}
