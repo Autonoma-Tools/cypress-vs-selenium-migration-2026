@@ -1,9 +1,0 @@
-{
-  "version": 1,
-  "slug": "cypress-vs-selenium-migration-2026",
-  "step": "deps_written",
-  "completed_specs": ["selenium-test-1", "cypress-test-1", "selenium-test-2", "cypress-test-2", "selenium-test-3", "cypress-test-3"],
-  "pending_specs": [],
-  "created_at": "2026-04-13T00:00:00Z",
-  "updated_at": "2026-04-13T00:00:00Z"
-}
